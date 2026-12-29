@@ -1,4 +1,3 @@
-package POO;
 import java.util.Scanner;
 
 public class Main {
@@ -12,8 +11,6 @@ public class Main {
 //
 //        switch_case.execute(options);
 
-       //  NestedLoops.execute();
-        myClass myObj = new myClass();
-        System.out.println(myObj.x);
+       //  NestedLoops.execute()
     }
 }
